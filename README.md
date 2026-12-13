@@ -26,6 +26,10 @@ This Windows system tray tool gives users quick access to common Microsoft Intun
 
 ## Quickstart
 
+This repository contains the V2 tray client. For the older script discussed in [intune-scripts #20](https://github.com/JayRHa/intune-scripts/issues/20), check the installed startup entry before migrating so both versions do not run at once.
+
+Run `./tests/SystemInfo.Tests.ps1` for the offline adapter and update checks. For an interactive pilot on Windows, sign in as the intended user, start the [tray client](sources/IntuneSystemTrayV2/IntuneSystemTrayV2/Create-IntuneSystemtrayV2.ps1) from its folder and inspect the icon and device information. Avoid triggering a sync during this check. After installing to a pilot device, restart, sign in again and verify a single icon and a working menu. A background SYSTEM session cannot confirm the user experience.
+
 Get the source locally:
 
 ```bash
